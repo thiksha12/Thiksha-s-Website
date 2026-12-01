@@ -1,4 +1,3 @@
-
 ---
 title: "Blog"
 ---
@@ -17,9 +16,9 @@ Welcome to my blog! Here you'll find my coursework for ECON 3201.
 
 ### Completed Assignment
 
-[View My Completed Econometrics Assignment 1 (PDF)](<2026-10-06-my-first-blog-post/econ_3201_a1-answers final (2).pdf>)
+[View My Completed Econometrics Assignment 1 (PDF)](2026-10-06-my-first-blog-post/econ_3201_a1-answers%20final%20(2).pdf)
 
----
+------------------------------------------------------------------------
 
 ## Econometrics Assignment 2
 
@@ -31,5 +30,25 @@ Welcome to my blog! Here you'll find my coursework for ECON 3201.
 
 ### Completed Assignment
 
-[View Assignment 2 (PDF)](<2026-11-06-my-second-blog-post/econ_3201_a2 final.pdf>)
-[View Assignment 2 (QMD)](2026-11-06-my-second-blog-post/econ_3201_a2 final.qmd)
+[View Assignment 2 (PDF)](2026-11-06-my-second-blog-post/econ_3201_a2%20final.pdf) [View Assignment 2 (QMD)](2026-11-06-my-second-blog-post/econ_3201_a2%20final.qmd)
+
+
+
+---
+
+## Econometrics Assignment 3
+
+**Course:** ECON 3201 – Econometrics for Economics and Finance
+
+**University:** University of Winnipeg
+
+**Assignment:** Assignment 3 – December 1, 2026
+
+### Completed Assignment
+
+[View Assignment 3 (PDF)](2026-12-01-my-third-blog-post/econ_3201_a3-final.pdf)
+
+[View Assignment 3 (QMD)](2026-12-01-my-third-blog-post/econ_3201_a3%20final.qmd)
+
+
+

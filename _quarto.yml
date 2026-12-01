@@ -4,7 +4,11 @@ project:
   output-dir: docs
   resources:
     - "Blog/**/*.pdf"
+    - "Blog/**/*.qmd"
     - "posts/2026-11-06-my-second-blog-post/econ_3201_a2-final.pdf"
+  render:
+    - "*.qmd"
+    - "!Blog/**/econ_*.qmd"
 
 website:
   title: "Thiksha's Website"
@@ -14,7 +18,7 @@ website:
         text: Home
       - href: Blog/index.qmd
         text: Blog
-      
+
 format:
   html:
     theme:
